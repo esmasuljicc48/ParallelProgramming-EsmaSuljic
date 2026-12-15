@@ -1,0 +1,8 @@
+Job ID: 20
+Requested: 4 CPUs
+Running stress on 4 cores
+Started at Mon Dec 14 03:03:30 PM CET 2026
+stress: info: [47903] dispatching hogs: 4 cpu, 0 io, 0 vm, 0 hdd
+stress: info: [47903] successful run completed in 521s
+[2026-12-14T15:12:11.734] error: *** JOB 20 ON esma-VirtualBox CANCELLED AT 2026-12-14T15:12:11 DUE TO TIME LIMIT ***
+Finished at Mon Dec 14 03:12:11 PM CET 2026

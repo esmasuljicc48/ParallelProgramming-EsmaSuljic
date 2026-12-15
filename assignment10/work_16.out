@@ -1,0 +1,5 @@
+Job started at Mon Dec 14 03:01:03 PM CET 2026
+Job ID: 16
+Running on: esma-VirtualBox
+Using 4 processors
+[2026-12-14T15:02:55.221] error: *** JOB 16 ON esma-VirtualBox CANCELLED AT 2026-12-14T15:02:55 DUE to SIGNAL Terminated ***
